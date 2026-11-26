@@ -6,8 +6,6 @@
   "plugin": "com.java.beipuo.gtladdfix.mixin.CompatibilityPlugin",
   "refmap": "gtladdfix.refmap.json",
   "mixins": [
-    "DataItemBehaviorMixin",
-    "ConfigReferencesMixin",
     "AdvancedHatchRecipesMixin"
   ],
   "client": [
